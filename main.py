@@ -17,8 +17,9 @@ It writes the notice to /output/entry.txt.
 import os
 
 # The notice, honest about the timing: it never expires while you
-# browse, only mid-payment. The sting is the last word — the password
-# you just typed will be demanded again, and once is never enough.
+# browse, only mid-payment, cart full. The sting is the last word —
+# the password you just typed will be demanded again, and once is
+# never enough for security theatre.
 NOTICE = (
     "Your session has expired. For your security, we logged you out "
     "mid-payment, deleted your cart, and will now ask for the "
